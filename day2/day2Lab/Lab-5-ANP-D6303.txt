@@ -1,0 +1,11 @@
+
+
+My name is Nikhil Gupta, and I am from Bhiwandi.
+I have completed my B.Sc. in Computer Science from Laxman Devram College.
+I am learning Python Full Stack Development at Anudip Foundation to improve my technical skills and build my career in the software development field.
+I enjoy learning new technologies and building web applications.
+My strengths are that I am a quick learner and always ready to learn new things. I also want to improve my communication skills.
+My goal is to become a successful Software Developer.
+
+
+Thank you.
