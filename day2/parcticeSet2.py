@@ -146,10 +146,15 @@
 
 # que1 : Use a for loop to print numbers from 1 to 10, but stop the loop with break when the number reaches 5.
 
+
 # for i in range(1,10,1):
 #     if i == 6:
 #         break
 #     print(i)
+
+
+
+
 
 # que1 : Print numbers from 1 to 20, using continue to skip every number divisible by 3.
 
@@ -158,7 +163,13 @@
 #         continue
 #     print(i)
 
-# que3 : Loop from 1 to 5 and use pass when the number is 3. Print all the numbers and observe what pass does.
+# # que3 : Loop from 1 to 5 and use pass when the number is 3. Print all the numbers and observe what pass does.
+
+# for i in range(1,6,1):
+#     if i == 3:
+#         pass
+#     print(i)
+
 
 # que 4: Password check: Use a while loop to keep asking for a password. Use break when it is correct, and allow only 3 attempts.
 
@@ -166,9 +177,31 @@
 # correctPassword = 2000
 # attempt = 0
 
-# inputPassword = int(input("Enter your password note only 3 attempy to try"))
 
-# while correctPassword == inputPassword :
+# while attempt < 3 :
+#     inputPassword = int(input("Enter your password note only 3 attempy to try :- "))
+#     attempt = attempt +1
+#     if inputPassword == correctPassword :
+#         print("You enter a correct password!!!!!!")
+#         break
+#     else:
+#         print("You enter a wrong password Please try again")
+# else:
+#     print("Access block")
 
 
 # que 5: Take a word from the user and loop through its letters. Print the first vowel and stop with break. If there is no vowel, print "No vowel found".
+
+vowels = ["a","e","i","o","u"]
+
+
+
+wordsInputs = input("Enter Your words :- ")
+
+for wordsInputs in wordsInputs:
+    if wordsInputs in vowels:
+        print("First voewls is",wordsInputs)
+        break
+else:
+    print("vowels not found")
+ 
